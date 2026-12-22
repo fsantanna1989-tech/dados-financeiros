@@ -159,6 +159,8 @@ Oceans14: https://www.oceans14.com.br/
 Fundamentei: https://fundamentei.com/
 \
 Dados B3 (API REST + MCP) - Info: https://dadosb3.com - MCP: https://dadosb3.com/mcp
+\
+Quantifique (indicadores com a conta e o link para o documento da CVM em cada número; insiders e recompras do Formulário 358) - Site: https://quantifique.com.br - Estudo com os dados para baixar (CC BY 4.0): https://quantifique.com.br/estudos/insiders-recompras-apos-eleicao-2026
 
 
 ### TESOURO DIRETO
